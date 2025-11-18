@@ -1,0 +1,13 @@
+    releve (Attribut: RIB)
+             |
+  ------------------------------------
+  |               |                  |
+dateReleve       solde          operations (Attributs: dateDebut, dateFin)
+  |               |                  |
+(texte)         (texte)        ------------------------ ……………………………
+                               |              |         
+                           operation      operation   
+                          (Attributs:    (Attributs: 
+                           type, date,    type, date,  
+                           montant,       montant,    
+                           description)   description) 

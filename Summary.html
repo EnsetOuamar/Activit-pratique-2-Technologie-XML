@@ -1,0 +1,64 @@
+<!DOCTYPE HTML>
+<html>
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>Relevé de Compte</title>
+      <style>
+                    body { font-family: Arial, sans-serif; margin: 20px; }
+                    h1, h2 { color: #003366; }
+                    table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+                    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                    .credit { color: green; }
+                    .debit { color: red; }
+                    .summary { margin-top: 20px; padding: 15px; background-color: #fff; border: 1px solid #cce; }
+                </style>
+   </head>
+   <body>
+      <h1>Relevé de Compte Bancaire</h1>
+      <p><strong>RIB :</strong>011112222333344445555666</p>
+      <p><strong>Date du relevé :</strong>2025-11-10</p>
+      <p><strong>Solde :</strong>14,500.00 DH</p>
+      <h2>Détail des Opérations</h2>
+      <p>Période du 2025-01-01 au 2025-01-30</p>
+      <div class="summary"><strong>Total des crédits : </strong><span class="credit">79,000.00 DH
+            </span><br><strong>Total des débits : </strong><span class="debit">3,520.00 DH
+            </span></div>
+      <table>
+         <tr>
+            <th>Type</th>
+            <th>Date</th>
+            <th>Montant</th>
+            <th>Description</th>
+         </tr>
+         <tr>
+            <td class="credit">CREDIT</td>
+            <td>2025-01-01</td>
+            <td class="credit">9,000.00 DH
+               </td>
+            <td>Vers Espèce</td>
+         </tr>
+         <tr>
+            <td class="debit">DEBIT</td>
+            <td>2025-01-11</td>
+            <td class="debit">3,400.00 DH
+               </td>
+            <td>Chèque Guichet</td>
+         </tr>
+         <tr>
+            <td class="debit">DEBIT</td>
+            <td>2025-01-15</td>
+            <td class="debit">120.00 DH
+               </td>
+            <td>Prélèvement Assurence</td>
+         </tr>
+         <tr>
+            <td class="credit">CREDIT</td>
+            <td>2025-01-25</td>
+            <td class="credit">70,000.00 DH
+               </td>
+            <td>Virement ..</td>
+         </tr>
+      </table>
+   </body>
+</html>
